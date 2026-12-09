@@ -1,5 +1,5 @@
 # GENERA_MANIFEST_HASH.ps1
-# Calcola il manifest di confronto del codice puro MSYS (regola 4 di MSYS_00_REGOLE_CODIFICA.md).
+# Calcola il manifest di confronto del codice puro MSYS (regola 4 di CLAUDE.md (radice MSYS)).
 #
 # Perimetro: solo i file di testo dentro le cartelle OBJECT dei microprogetti
 #            (.cls .bas .frm .md .bat .ps1). Esclusi: .mdb, LOGS, BACKUP_*, .ldb, .git,
@@ -143,7 +143,7 @@ try {
     $totale = ([BitConverter]::ToString((New-Object Security.Cryptography.SHA256Managed).ComputeHash($utf8.GetBytes($corpo))) -replace '-', '').ToLowerInvariant()
 
     $testa = New-Object System.Collections.Generic.List[string]
-    $testa.Add('# MANIFEST HASH MSYS - codice puro (regola 4 di MSYS_00_REGOLE_CODIFICA.md)')
+    $testa.Add('# MANIFEST HASH MSYS - codice puro (regola 4 di CLAUDE.md (radice MSYS))')
     $testa.Add("# luogo: $Luogo")
     $testa.Add("# data: $(Get-Date -Format 'yyyy-MM-dd HH:mm')")
     $testa.Add("# file: $($chiavi.Count)")
