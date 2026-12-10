@@ -1,6 +1,6 @@
 # MANIFEST HASH MSYS - codice puro (regola 4 di CLAUDE.md (radice MSYS))
 # luogo: CASA
-# data: 2026-12-10 16:40
+# data: 2026-12-10 21:02
 # file: 114
 # totale: de9cbfbfa23ad77b0741520955fef4e4f0fe11f89e3f8b882870458ac1ae97c7
 # formato: <sha256 normalizzato (CRLF=LF)>  <percorso relativo a MSYS>
